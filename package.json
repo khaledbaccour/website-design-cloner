@@ -1,0 +1,15 @@
+{
+  "name": "website-cloner",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Visual website-cloner pipeline: discover top modern sites in a niche, screenshot them, pick the best-looking, extract exact design tokens, then build a front-only Next.js clone for the client's content.",
+  "scripts": {
+    "postinstall": "playwright install chromium",
+    "screenshot": "node scripts/screenshot.mjs",
+    "tokens": "node scripts/extract-tokens.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

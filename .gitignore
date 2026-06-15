@@ -1,0 +1,12 @@
+node_modules/
+runs/
+builds/
+*.log
+.DS_Store
+
+# Debug / scratch artifacts (may contain captured PII or stray screenshots)
+.playwright-mcp/
+.claude/
+/*.png
+analyze.json
+skeleton.txt
